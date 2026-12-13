@@ -1,8 +1,8 @@
-# coco-patchouli-spine-20261213
+# coco-mademoiselle-inspired-recipe-20261213b
 
 [![make.fun bounty](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_campaign=works-v4)
-[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Gading123-alt/coco-patchouli-spine-20261213/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_campaign=works-v4)
-[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Gading123-alt/coco-patchouli-spine-20261213/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_campaign=works-v4)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Gading123-alt/coco-mademoiselle-inspired-recipe-20261213b/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_campaign=works-v4)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Gading123-alt/coco-mademoiselle-inspired-recipe-20261213b/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_campaign=works-v4)
 
 ## Patchouli Spine, Lychee Heart
 
